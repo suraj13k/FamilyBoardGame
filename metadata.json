@@ -1,0 +1,6 @@
+{
+  "name": "Family Board Game",
+  "description": "A playful peer-to-peer Sequence-style 5-in-a-row tabletop card and board game for family game night.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
